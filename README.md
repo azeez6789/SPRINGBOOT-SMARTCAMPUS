@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ParkBay – Online Parking Management System 🅿️
 
 ParkBay is a full-stack MERN-based Online Parking Management System designed to manage parking slots, bookings, memberships, and payments efficiently through both online and on-site (gate) bookings.
@@ -64,3 +65,7 @@ npm run dev
 cd frontend
 npm install
 npm run dev
+=======
+# SPRINGBOOT-SMARTCAMPUS
+THIS IS  BASED ON THE SPRING BOOT
+>>>>>>> 64e35d08d2149357594b853a2e54516378347c24
